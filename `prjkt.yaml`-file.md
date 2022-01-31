@@ -1,6 +1,4 @@
 
-## `prjkt.yaml`
-
 It's a simple file you can store in the root folder and does many things.
 
 <details>
