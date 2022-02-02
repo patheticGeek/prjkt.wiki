@@ -1,3 +1,4 @@
+### `prjkt.yaml` file
 
 It's a simple file you can store in the root folder and does stuff after repo has been cloned.
 
